@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - Intermediate Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navigation">
+            <a href="#todo-section">To-Do List</a>
+            <a href="#contact-section">Sign Up</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="todo-section" class="card">
+            <h2>To-Do List</h2>
+            <p>Add and remove tasks.</p>
+            <div class="todo-input-container">
+                <input type="text" id="todo-input" placeholder="Enter a new task...">
+                <button id="add-task-btn">Add</button>
+            </div>
+            <ul id="task-list">
+                </ul>
+        </section>
+
+        <section id="contact-section" class="card">
+            <h2>Create an Account</h2>
+            <div id="form-success-message" class="success-message">Your account has been created successfully!</div>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="fullName" required>
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirmPassword" required>
+                    <small class="error-message"></small>
+                </div>
+                <button type="submit">Sign Up</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>ApexPlanet Internship - Task 2</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
