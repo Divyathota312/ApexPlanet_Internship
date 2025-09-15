@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - MyStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">MyStore</a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Checkout</h1>
+        <div class="checkout-layout">
+            
+            <div class="checkout-summary card">
+                <h2>Order Summary</h2>
+                <div id="summary-item-list">
+                    </div>
+                <h3 id="summary-total">Total: ₹0.00</h3>
+            </div>
+
+            <form id="checkout-form" class="checkout-form card">
+                <h2>Shipping & Payment</h2>
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" required>
+                </div>
+                
+                <hr>
+                
+                <div class="form-group">
+                    <label for="card-number">Credit Card Number</label>
+                    <input type="text" id="card-number" placeholder="1111-2222-3333-4444" required>
+                </div>
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="expiry">Expiry (MM/YY)</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" required>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width:100%;">Place Order</button>
+            </form>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 MyStore. Final Capstone Project.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

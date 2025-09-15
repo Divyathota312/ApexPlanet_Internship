@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - MyStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">MyStore</a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="cart.html" class="nav-link active">Cart (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Your Shopping Cart</h1>
+        <div id="cart-container">
+            </div>
+        <div id="cart-summary" class="cart-summary">
+           <h3 id="cart-total">Total: ₹0.00</h3>
+            <a href="checkout.html" class="btn-primary">Proceed to Checkout</a>
+            <button class="btn-danger" id="clear-cart-btn">Clear Cart</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 MyStore. Final Capstone Project.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
